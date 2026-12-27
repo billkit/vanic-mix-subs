@@ -1,6 +1,6 @@
 subscription:
   name: Vanic24/VPN 通用订阅
-  updated: '2026-12-27 05:34:45'
+  updated: '2026-12-27 13:03:42'
   node_count: 403
   skipped: 12
 nodes_txt: 'vless://fc1dd39c-e1dd-40b2-84b3-8b1c5d442c96@nnjvd-1cxs.vdk-12l.andylikebing.com:31119?encryption=none&type=tcp&security=tls&flow=xtls-rprx-vision&allowInsecure=0#%F0%9F%87%AE%F0%9F%87%AA%20IE-1%20%7C%208EB
